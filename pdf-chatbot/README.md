@@ -1,5 +1,9 @@
 # PDF Chatbot (LangChain + RAG)
 
+<p align="center">
+  <img width="953" height="858" alt="image" src="https://github.com/user-attachments/assets/d3645f40-e57b-477b-8bbf-b7003825d104" />
+</p>
+
 Чат-бот, который отвечает на вопросы по загруженному PDF-документу.
 
 ## Как это работает
